@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.GlassTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_wallpaper</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/Anim.ActivityFade</item>
+    </style>
+
+    <style name="Anim.ActivityFade" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_slide_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_slide_out</item>
+    </style>
+
+    <style name="GlassText" parent="android:Widget.TextView" />
+
+    <style name="GlassText.Title">
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/txt_primary</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">3</item>
+        <item name="android:shadowRadius">9</item>
+    </style>
+
+    <style name="GlassText.Subtitle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/txt_secondary</item>
+    </style>
+
+    <style name="GlassText.RowHeader">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/txt_primary</item>
+        <item name="android:alpha">0.92</item>
+    </style>
+
+    <style name="GlassText.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/txt_secondary</item>
+    </style>
+
+    <style name="GlassCard">
+        <item name="android:foreground">@drawable/focus_ring</item>
+    </style>
+
+</resources>

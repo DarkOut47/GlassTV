@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlassTV</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_live">Каналы</string>
+    <string name="tab_apps">Приложения</string>
+    <string name="tab_settings">Настройки</string>
+
+    <string name="row_my">Мои приложения</string>
+    <string name="row_system">Система и сервисы</string>
+    <string name="row_all">Все приложения</string>
+
+    <string name="add_app">Добавить приложение</string>
+    <string name="add_app_hint">Выберите любое установленное приложение, чтобы закрепить его на главной</string>
+
+    <string name="greet_morning">Доброе утро</string>
+    <string name="greet_day">Добрый день</string>
+    <string name="greet_evening">Добрый вечер</string>
+    <string name="greet_night">Доброй ночи</string>
+
+    <string name="settings_theme">Тема оформления</string>
+    <string name="theme_dark">Тёмное стекло</string>
+    <string name="theme_light">Светлое стекло</string>
+    <string name="theme_auto">Как в системе</string>
+
+    <string name="settings_accent">Основной цвет</string>
+    <string name="settings_blur">Сила размытия стекла</string>
+    <string name="settings_anim">Скорость анимаций</string>
+    <string name="settings_clock">Показывать часы</string>
+    <string name="settings_weather">Погода на главной</string>
+    <string name="settings_compact">Компактный ряд приложений</string>
+    <string name="settings_autostart">Автозапуск при включении ТВ</string>
+    <string name="settings_dpad">Отклик на стрелки пульта</string>
+
+    <string name="settings_clean">Очистка системы</string>
+    <string name="clean_intro">Здесь можно отключить сервисы SberBox, которые вы не используете: лишние медиаприложения, фоновые службы и компоненты телеметрии. Всё можно вернуть в один клик.</string>
+    <string name="clean_disable">Отключить</string>
+    <string name="clean_enable">Включить обратно</string>
+    <string name="clean_uninstall">Удалить обновления</string>
+    <string name="clean_done">Готово</string>
+    <string name="clean_need_write">Для автоматического отключения нужно разрешить GlassTV изменять системные настройки (ADB / root). Без прав откроется меню приложения — там можно выключить вручную.</string>
+
+    <string name="settings_net">Сеть</string>
+    <string name="net_guard">Держать Wi-Fi включённым</string>
+    <string name="net_guard_desc">Фоновая служба не даёт SberBox «усыплять» адаптер Wi-Fi. Проверка интернета каждые 30 секунд.</string>
+    <string name="net_ping">Проверить соединение</string>
+
+    <string name="settings_tips">Лайфхаки</string>
+    <string name="tips_body">Совет: если YouTube на прошивке Сбера открывается урезанным (только прокси) — это TV-сборка от Sber. Поставьте обычный мобильный APK YouTube через «Добавить приложение» → APKPure/ADB, интерфейс будет полным.\n\nЕсли приставка сама отключает Wi-Fi во время сна — включите «Держать Wi-Fi включённым» в разделе Сеть.</string>
+
+    <string name="search_hint">Поиск приложений…</string>
+    <string name="open">Открыть</string>
+    <string name="info">О приложении</string>
+    <string name="remove">Убрать с главной</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="close">Закрыть</string>
+    <string name="empty_row">Пусто. Нажмите «Добавить приложение», чтобы собрать свой ряд.</string>
+</resources>

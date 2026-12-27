@@ -1,0 +1,10 @@
+/workspace/GlassTV/app/src/main/java/glasstv/sber/MainActivity.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/BootReceiver.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/NetGuardService.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/Cleaner.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/Glass.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/Apps.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/Sheet.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/SettingsActivity.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/GlassApp.kt
+/workspace/GlassTV/app/src/main/java/glasstv/sber/Prefs.kt

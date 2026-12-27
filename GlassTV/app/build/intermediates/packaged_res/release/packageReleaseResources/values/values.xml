@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_base">#FF5AC8FA</color>
+    <color name="glass_fill">#24FFFFFF</color>
+    <color name="glass_fill_strong">#3DFFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="scrim_bottom">#CC05070C</color>
+    <color name="scrim_top">#B305070C</color>
+    <color name="sheet_bg">#F00A0D14</color>
+    <color name="txt_primary">#F2FFFFFF</color>
+    <color name="txt_secondary">#99E6ECF5</color>
+    <string name="add_app">Добавить приложение</string>
+    <string name="add_app_hint">Выберите любое установленное приложение, чтобы закрепить его на главной</string>
+    <string name="app_name">GlassTV</string>
+    <string name="cancel">Отмена</string>
+    <string name="clean_disable">Отключить</string>
+    <string name="clean_done">Готово</string>
+    <string name="clean_enable">Включить обратно</string>
+    <string name="clean_intro">Здесь можно отключить сервисы SberBox, которые вы не используете: лишние медиаприложения, фоновые службы и компоненты телеметрии. Всё можно вернуть в один клик.</string>
+    <string name="clean_need_write">Для автоматического отключения нужно разрешить GlassTV изменять системные настройки (ADB / root). Без прав откроется меню приложения — там можно выключить вручную.</string>
+    <string name="clean_uninstall">Удалить обновления</string>
+    <string name="close">Закрыть</string>
+    <string name="empty_row">Пусто. Нажмите «Добавить приложение», чтобы собрать свой ряд.</string>
+    <string name="greet_day">Добрый день</string>
+    <string name="greet_evening">Добрый вечер</string>
+    <string name="greet_morning">Доброе утро</string>
+    <string name="greet_night">Доброй ночи</string>
+    <string name="info">О приложении</string>
+    <string name="net_guard">Держать Wi-Fi включённым</string>
+    <string name="net_guard_desc">Фоновая служба не даёт SberBox «усыплять» адаптер Wi-Fi. Проверка интернета каждые 30 секунд.</string>
+    <string name="net_ping">Проверить соединение</string>
+    <string name="ok">ОК</string>
+    <string name="open">Открыть</string>
+    <string name="remove">Убрать с главной</string>
+    <string name="row_all">Все приложения</string>
+    <string name="row_my">Мои приложения</string>
+    <string name="row_system">Система и сервисы</string>
+    <string name="search_hint">Поиск приложений…</string>
+    <string name="settings_accent">Основной цвет</string>
+    <string name="settings_anim">Скорость анимаций</string>
+    <string name="settings_autostart">Автозапуск при включении ТВ</string>
+    <string name="settings_blur">Сила размытия стекла</string>
+    <string name="settings_clean">Очистка системы</string>
+    <string name="settings_clock">Показывать часы</string>
+    <string name="settings_compact">Компактный ряд приложений</string>
+    <string name="settings_dpad">Отклик на стрелки пульта</string>
+    <string name="settings_net">Сеть</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="settings_tips">Лайфхаки</string>
+    <string name="settings_weather">Погода на главной</string>
+    <string name="tab_apps">Приложения</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_live">Каналы</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="theme_auto">Как в системе</string>
+    <string name="theme_dark">Тёмное стекло</string>
+    <string name="theme_light">Светлое стекло</string>
+    <string name="tips_body">Совет: если YouTube на прошивке Сбера открывается урезанным (только прокси) — это TV-сборка от Sber. Поставьте обычный мобильный APK YouTube через «Добавить приложение» → APKPure/ADB, интерфейс будет полным.\n\nЕсли приставка сама отключает Wi-Fi во время сна — включите «Держать Wi-Fi включённым» в разделе Сеть.</string>
+    <style name="Anim.ActivityFade" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_slide_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_slide_out</item>
+    </style>
+    <style name="GlassCard">
+        <item name="android:foreground">@drawable/focus_ring</item>
+    </style>
+    <style name="GlassText" parent="android:Widget.TextView"/>
+    <style name="GlassText.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/txt_secondary</item>
+    </style>
+    <style name="GlassText.RowHeader">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/txt_primary</item>
+        <item name="android:alpha">0.92</item>
+    </style>
+    <style name="GlassText.Subtitle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/txt_secondary</item>
+    </style>
+    <style name="GlassText.Title">
+        <item name="android:textSize">34sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/txt_primary</item>
+        <item name="android:shadowColor">#66000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">3</item>
+        <item name="android:shadowRadius">9</item>
+    </style>
+    <style name="Theme.GlassTV" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_wallpaper</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/Anim.ActivityFade</item>
+    </style>
+</resources>

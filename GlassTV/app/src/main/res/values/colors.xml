@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- тёмное стекло (по умолчанию) -->
+    <color name="txt_primary">#F2FFFFFF</color>
+    <color name="txt_secondary">#99E6ECF5</color>
+    <color name="glass_fill">#24FFFFFF</color>
+    <color name="glass_fill_strong">#3DFFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="scrim_top">#B305070C</color>
+    <color name="scrim_bottom">#CC05070C</color>
+    <color name="sheet_bg">#F00A0D14</color>
+    <color name="accent_base">#FF5AC8FA</color>
+</resources>
