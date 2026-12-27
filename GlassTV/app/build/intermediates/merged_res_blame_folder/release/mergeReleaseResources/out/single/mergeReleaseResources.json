@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "glasstv.sber.app-release-27:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "glasstv.sber.app-main-28:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_bg_wallpaper.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/bg_wallpaper.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "glasstv.sber.app-main-28:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_trash.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_trash.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_glass_tile.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/glass_tile.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_glass_chip.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/glass_chip.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/anim_fade_slide_out.xml.flat",
+        "source": "glasstv.sber.app-main-28:/anim/fade_slide_out.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_glass_sheet.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/glass_sheet.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_search.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "glasstv.sber.app-main-28:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_glass_circle.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/glass_circle.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_focus_ring.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/focus_ring.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_glass_panel.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/glass_panel.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_settings.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_chevron_down.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_chevron_down.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_add.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_live.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_live.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/anim_fade_slide_in.xml.flat",
+        "source": "glasstv.sber.app-main-28:/anim/fade_slide_in.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_wifi.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_wifi.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_person.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_bolt.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_bolt.xml"
+    },
+    {
+        "merged": "glasstv.sber.app-release-27:/drawable_ic_apps.xml.flat",
+        "source": "glasstv.sber.app-main-28:/drawable/ic_apps.xml"
+    }
+]

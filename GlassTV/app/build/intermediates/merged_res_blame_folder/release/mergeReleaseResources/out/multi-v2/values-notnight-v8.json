@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "glasstv.sber.app-mergeReleaseResources-25:/values-notnight-v8/values-notnight-v8.xml",
+            "map": [
+                {
+                    "source": "/workspace/GlassTV/app/src/main/res/values-notnight/colors.xml",
+                    "from": {
+                        "startLines": "5,6,7,9,8,10,3,4",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "181,228,282,377,331,426,83,131",
+                        "endColumns": "46,53,48,48,45,44,47,49",
+                        "endOffsets": "223,277,326,421,372,466,126,176"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,102,156,205,254,300,345,393",
+                        "endColumns": "46,53,48,48,45,44,47,49",
+                        "endOffsets": "97,151,200,249,295,340,388,438"
+                    }
+                }
+            ]
+        }
+    ]
+}
